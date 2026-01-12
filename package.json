@@ -1,0 +1,12 @@
+{
+  "name": "@infinityxone/docsync-engine",
+  "version": "1.0.0",
+  "description": "DocSync Engine - Bi-directional document sync across Drive, Firestore, GitHub, and Admin",
+  "main": "src/index.ts",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/InfinityXOneSystems/docsync-engine.git"
+  },
+  "author": "Infinity X One Systems",
+  "license": "MIT"
+}
